@@ -13,8 +13,7 @@ _alina.zeng(at)ubc.ca_
 
  * (5) discuss the implications for managing tree populations in a rapidly warming world
 
-
-
+***
 
 ## Paper mentioned in Aitken & Bemmels that we might want to read 
 (St Clair and Howe 2007; K.J. Liepe, A. Hamann, P. Smets,
@@ -44,6 +43,8 @@ strongly correlated with provenance temperature regimes
 than with annual or seasonal precipitation variables for
 many temperate and boreal species 
 
+***
+
 ## Using common gardens to predict responses to climate change
 ### Questions to be answered:
 * To what extent are patterns of local adaptation along climatic gradients similar among species within a given geographic
@@ -52,3 +53,50 @@ region?
 can average patterns of sympatric variation guide AGF or
 identify critical climatic variables as a first approximation
 for untested species?
+
+> Aitken & Bemmels reanalysed data from the literature
+> on provenance trials in temperate tree species from western
+> North America to address these questions.
+
+### Provenance trial data sets
+Aitken & Bemmels focused on adaptive clines in 3 traits expected to
+impact fitness of natural populations that are commonly
+phenotypes: 
+
+(1) height growth potential
+
+(2) timing of spring shoot phenological events associated with growth initiation (‘spring events’)
+
+(3) timing of fall phenological events associated with growth cessation (‘fall events’)
+
+* Aitken & Bemmels identified
+clines along gradients in mean annual temperature
+(MAT), selected as a broad proxy for overall climate, and
+mean summer precipitation (MSP), intended to reflect
+growing season drought stress. 
+
+* Due to few studies on trees
+species from very dry climates, and less consistent adaptive
+clines identified along the gradient in MSP, we focus primarily on results for MAT and caution that our results may not be applicable to species and regions where climates are becoming much drier and drought-related mortality is a major concern (Allen et al. 2010).
+
+### How Aitken & Bemmels searched for datasets
+
+* searched the literature for data sets from provenance
+trials in which height or timing of spring or fall shoot
+events was reported. 
+* search was restricted to temperate
+tree species native to western Canada and the United States,
+west of and including the Rocky Mountains. 
+* Species native
+to this region but found primarily in boreal forests, deserts,
+grasslands or Mediterranean climates were excluded. 
+
+* initially searched **using Web of Science** (Thompson Reuters, New York, NY) for **articles on provenance trials and common
+gardens individually for each tree species native to British Columbia** (Klinka et al. 2000). 
+* then expanded
+this search to include all conifers and common angiosperm
+trees (Little 1971) that met our broader geographic and
+ecological criteria, by **scanning titles of search results for**
+**species plus the word ‘provenance’ in the University of**
+**Michigan Library (using Summon, ProQuest, Ann Arbor,**
+**MI, USA).**
