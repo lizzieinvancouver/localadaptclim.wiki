@@ -154,9 +154,14 @@ that had
 > > > (iii) at least nine populations with 25
 > > > individuals each, regardless of family structure
 
+(refer to Table S1 in Supporting information)
 
-## Supporting information
+Provenance MAT was estimated for each population
+using ClimateWNA (Wang et al. 2012) with provenance
+latitude, longitude and elevation provided in original publications.
 
-[Supporting information](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Feva.12293&file=eva12293-sup-0001-supinfo.pdf)
+***
+
+## [Supporting information](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Feva.12293&file=eva12293-sup-0001-supinfo.pdf)
 
 
