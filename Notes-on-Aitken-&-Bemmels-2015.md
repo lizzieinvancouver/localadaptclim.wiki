@@ -79,7 +79,7 @@ growing season drought stress.
 species from very dry climates, and less consistent adaptive
 clines identified along the gradient in MSP, we focus primarily on results for MAT and caution that our results may not be applicable to species and regions where climates are becoming much drier and drought-related mortality is a major concern (Allen et al. 2010).
 
-### How Aitken & Bemmels searched for datasets
+## How Aitken & Bemmels searched for datasets
 
 * searched the literature for data sets from provenance
 trials in which height or timing of spring or fall shoot
@@ -100,3 +100,56 @@ ecological criteria, by **scanning titles of search results for**
 **species plus the word ‘provenance’ in the University of**
 **Michigan Library (using Summon, ProQuest, Ann Arbor,**
 **MI, USA).**
+
+> We retained data sets in which multiple populations
+were grown in a common environment, including
+greenhouse environments and field sites within and beyond
+the species’ native range. 
+
+> All data sets for ‘spring events’
+recorded the timing of bud flush, whereas we pooled timing
+of bud set, growth cessation and leaf abscission into a
+single category of ‘fall events’ because of an insufficient
+number of studies assessing bud set.
+
+
+### Applied 4 additional filters to control for quality and ensure comparability of data sets among species
+(i)
+the common environment must have been free of major
+pest or pathogen outbreaks, severe frost or drought damage,
+and other biotic or abiotic stressors. These stressors
+could differentially impact certain genotypes and thus mask
+genetic differences in growth potential among populations.
+
+(ii) Provenance geographic coordinates must have spanned
+at least five degrees of latitude or 50% of the species distribution
+**to ensure clines reflect broad-scale species-level patterns**.
+Small, geographically isolated populations and
+populations from a different subspecies or variety compared
+to the rest of the other populations were also
+excluded. 
+
+(iii) To avoid pseudoreplication, if height data
+were available for the same set of populations tested at
+multiple sites or measured at different ages, **only the most recent data from the site with the greatest mean height were included**. Because height was assessed at locations with relatively
+high site productivity, clines represent height
+growth potential under good growing conditions. If multiple
+observations of spring or fall events were available, only
+those from the year with the greatest variance in timing of
+these events were included. 
+
+(iv) Studies must have met
+minimum sample size criteria. **These criteria recognize the practical limitations to experiments in total sample size and tradeoffs between the number of individuals per population and the number of populations for estimating clines**.
+While experiments with many individuals per population (bulk samples) or more families per population estimate
+means precisely, experiments with many populations
+provide better estimates of clines. Thus, we accepted studies
+that had 
+> > > (i) at least 50 populations with as few as three
+> > > individuals each, 
+
+> > > (ii) at least nine populations of at least
+> > > three open-pollinated families each with at least three individuals
+> > > per family, or 
+
+> > > (iii) at least nine populations with 25
+> > > individuals each, regardless of family structure
