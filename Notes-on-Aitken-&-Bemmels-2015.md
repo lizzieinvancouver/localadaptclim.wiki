@@ -159,9 +159,23 @@ that had
 Provenance MAT was estimated for each population
 using ClimateWNA (Wang et al. 2012) with provenance
 latitude, longitude and elevation provided in original publications.
+> for more details, refer to Aitken & Bemmels page 8
 
-***
+* A total of 23 data sets (for 18 species) were available for height growth potential
+
+* 11 data sets (eight species) for spring events
+
+* six data sets (five species) for fall events (Fig. 4B, Tables S1–S3). 
+
+> > Datasets containing population
+> > means from all studies are archived in Dryad (Aitken and
+> > Bemmels 2015). 
+
+# need to take a look at the data on friday
 
 ## [Supporting information](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Feva.12293&file=eva12293-sup-0001-supinfo.pdf)
 
 
+
+
+# Clines in shoot phenology are more consistent in fall than spring
