@@ -157,4 +157,6 @@ that had
 
 ## Supporting information
 
-https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Feva.12293&file=eva12293-sup-0001-supinfo.pdf
+[Supporting information](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Feva.12293&file=eva12293-sup-0001-supinfo.pdf)
+
+
