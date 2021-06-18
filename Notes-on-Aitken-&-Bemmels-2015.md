@@ -153,3 +153,8 @@ that had
 
 > > > (iii) at least nine populations with 25
 > > > individuals each, regardless of family structure
+
+
+## Supporting information
+
+https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Feva.12293&file=eva12293-sup-0001-supinfo.pdf
