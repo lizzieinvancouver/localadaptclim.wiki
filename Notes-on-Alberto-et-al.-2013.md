@@ -70,3 +70,6 @@ Provided
 population sizes are sufficiently large, species
 with greater differences among populations in local
 phenotypic optimum and higher levels of genetic variance would be expected to have higher equilibrium differentiation
+
+
+# [Supporting information](https://onlinelibrary.wiley.com/doi/10.1111/gcb.12181)
