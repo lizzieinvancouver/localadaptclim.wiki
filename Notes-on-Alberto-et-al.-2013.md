@@ -58,3 +58,15 @@ increment
 of the growing season in spring
 * the timing of
 bud set, an indication of cessation of growth in fall.
+
+> Among all studies, these three traits had comparable levels
+of genetic differentiation between populations (mean
+value equal to 0.249, 0.324, and 0.392 for bud flush,
+height increment, and bud set, respectively
+
+
+
+Provided
+population sizes are sufficiently large, species
+with greater differences among populations in local
+phenotypic optimum and higher levels of genetic variance would be expected to have higher equilibrium differentiation
