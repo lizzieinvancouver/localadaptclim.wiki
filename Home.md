@@ -1,1 +1,1 @@
-Welcome to the localadaptclim wiki!
+Notes on existing literature. 
