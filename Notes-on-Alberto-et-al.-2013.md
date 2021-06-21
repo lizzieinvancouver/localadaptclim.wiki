@@ -31,3 +31,30 @@ of existing data (Lindner et al., 2010).
 > Hänninen & Tanino, 2011) or cold and drought tolerance
 > (Niinemets, 2010).
 > Evolution
+
+
+
+3. we examine the patterns of quantitative genetic
+variation in tree species in general and in these
+European conifers in particular to evaluate the effects
+of selection for local adaptation. 
+
+4. We reviewed the
+literature of provenance trials and found a total of
+112 studies on 19 relevant traits related mostly to
+phenology, growth, cold or drought tolerance or other
+ecophysiological traits, among which were 36 studies on European conifers.
+
+> Among 59 tree species
+studied, most were native to Europe and North America
+(23 and 29 species, respectively) while conifers were
+more studied than angiosperms (36 and 23 species,
+respectively).
+
+focused on the patterns of genetic variation for 
+* height
+increment
+* the timing of bud flush, at the beginning
+of the growing season in spring
+* the timing of
+bud set, an indication of cessation of growth in fall.
